@@ -1,0 +1,7 @@
+{
+  "name": "KrishiBuddy - AI Crop Doctor",
+  "description": "An intelligent crop disease detection and solution platform. Upload a photo of your crop or leaf, and our AI will diagnose diseases and recommend treatments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
